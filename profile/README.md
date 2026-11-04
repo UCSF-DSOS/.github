@@ -20,6 +20,7 @@ Register for upcoming workshops and classes [on our calendar](https://calendars.
 ## Python workshops
 
 - [*Data and Document Analysis with Python, SQL, and AI*](https://ucsf-dsos.github.io/UCSF-DSOS-Python-SQL-Workshops)
+- [*Local GenAI with Ollama*](https://ucsf-dsos.github.io/Local-AI-With-Ollama)
 
 ## R workshops
 
