@@ -18,7 +18,7 @@ Register for upcoming workshops and classes [on our calendar](https://calendars.
 # Course Materials
 
 ## AI Literacy
--[*AI in your Toolkit: Critical Approaches to Using AI in your Work - 2026-2027*](https://guides.ucsf.edu/AIforResearch/AIToolkit2026-27)
+- [*AI in your Toolkit: Critical Approaches to Using AI in your Work - 2026-2027*](https://guides.ucsf.edu/AIforResearch/AIToolkit2026-27)
 
 ## Python workshops
 
