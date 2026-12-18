@@ -28,7 +28,8 @@ Register for upcoming workshops and classes [on our calendar](https://calendars.
 ## R workshops
 
 - [*A Slower Introduction to R*](https://ucsf-dsos.github.io/a-slower-introduction-to-r)
-- [*Data Wrangling in R*](https://ucsf-dsos.github.io/data-wrangling-in-r) (work in progress)
+- [*Data Wrangling in R*](https://ucsf-dsos.github.io/data-wrangling-in-r)
+- [*Sharing R*](https://ucsf-dsos.github.io/sharing-r)
 
 ## Data Management Workshops
 - [*UCSF Data Management and Sharing Presentations*](https://canvas.ucsf.edu/enroll/6ADCDF) Note: requires UCSF login
